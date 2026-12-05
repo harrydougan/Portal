@@ -1408,8 +1408,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 10.000005, y: 0.0000029802343, z: 10.000002}
-  m_Center: {x: 0.0000019073486, y: 0.0000038146973, z: 0}
+  m_Size: {x: 10.000005, y: 1, z: 30}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!43 &125459311
 Mesh:
   m_ObjectHideFlags: 0
@@ -10486,8 +10486,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 10.000005, y: 0.0000029802343, z: 10.000002}
-  m_Center: {x: 0.0000019073486, y: 0, z: 0}
+  m_Size: {x: 10.000005, y: 1, z: 30}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &457079131
 GameObject:
   m_ObjectHideFlags: 0
@@ -15434,7 +15434,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 10.000005, y: 0.0000029802343, z: 10.000002}
+  m_Size: {x: 10.000005, y: 1, z: 30}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &479678932
 GameObject:
@@ -16613,7 +16613,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectPickup
   throwForce: 600
-  maxDistance: 4
+  maxDistance: 5
 --- !u!54 &569958800
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -21810,7 +21810,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 844545971}
+  m_Mesh: {fileID: 135077479}
 --- !u!33 &1082368294
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -23196,7 +23196,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 1937018916}
+  m_Mesh: {fileID: 1483144684}
 --- !u!33 &1200745904
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -26538,7 +26538,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 10, y: 0.00000059603684, z: 10}
+  m_Size: {x: 10, y: 1, z: 30}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1616737604
 GameObject:
@@ -30320,6 +30320,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7735217369473294288, guid: 72714f209b8aa7e4e91575968b9bbade, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8990275777456222248, guid: 72714f209b8aa7e4e91575968b9bbade, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8990275777456222248, guid: 72714f209b8aa7e4e91575968b9bbade, type: 3}
+      propertyPath: m_ProvidesContacts
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
