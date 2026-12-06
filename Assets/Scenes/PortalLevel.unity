@@ -16519,8 +16519,8 @@ GameObject:
   - component: {fileID: 569958797}
   - component: {fileID: 569958796}
   - component: {fileID: 569958800}
-  - component: {fileID: 569958799}
   - component: {fileID: 569958801}
+  - component: {fileID: 569958802}
   m_Layer: 7
   m_Name: Traveller
   m_TagString: Traveller
@@ -16595,25 +16595,11 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 6.5, y: 0.5, z: -2}
-  m_LocalScale: {x: 87, y: 87, z: 87}
+  m_LocalScale: {x: 100, y: 100, z: 100}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &569958799
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 569958794}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 630593454ab78a945994f8bcfb11fdfe, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ObjectPickup
-  throwForce: 600
-  maxDistance: 5
 --- !u!54 &569958800
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -16638,9 +16624,9 @@ Rigidbody:
   m_ImplicitTensor: 1
   m_UseGravity: 1
   m_IsKinematic: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_Constraints: 0
-  m_CollisionDetection: 0
+  m_CollisionDetection: 2
 --- !u!65 &569958801
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -16662,6 +16648,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.01, y: 0.01, z: 0.01}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &569958802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 569958794}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9827e7fe17f8da43990799c00e538dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectGrabbable
 --- !u!1 &583529545
 GameObject:
   m_ObjectHideFlags: 0
@@ -16881,50 +16879,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 603583249}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &607329339
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 607329340}
-  - component: {fileID: 607329341}
-  m_Layer: 7
-  m_Name: Temp Parent
-  m_TagString: Traveller
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &607329340
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 607329339}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1257499152}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &607329341
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 607329339}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 59e690e55bccba046a4be50e6be26671, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!1 &617897500
 GameObject:
   m_ObjectHideFlags: 0
@@ -17574,6 +17528,37 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 656674533}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &694249933
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 694249934}
+  m_Layer: 6
+  m_Name: ObjectGrabPoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &694249934
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 694249933}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 3}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1257499152}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!43 &725111117
 Mesh:
   m_ObjectHideFlags: 0
@@ -27799,6 +27784,23 @@ MonoBehaviour:
   blueSound: {fileID: 1764660414}
   orangeSound: {fileID: 479678933}
   invalidSound: {fileID: 547302070}
+--- !u!114 &1830173729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1482168287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6be78409158da94da8edd6d91810f1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPickupDrop
+  playerCameraTransform: {fileID: 1257499152}
+  objectGrabPointTransform: {fileID: 694249934}
+  pickUpLayerMask:
+    serializedVersion: 2
+    m_Bits: 128
 --- !u!1 &1836333041
 GameObject:
   m_ObjectHideFlags: 0
@@ -30487,11 +30489,14 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 5653955916814765940, guid: b67f53cd10809434ab347a33bed0508f, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 607329340}
+      addedObject: {fileID: 694249934}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3136479994014234615, guid: b67f53cd10809434ab347a33bed0508f, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1830173717}
+    - targetCorrespondingSourceObject: {fileID: 3136479994014234615, guid: b67f53cd10809434ab347a33bed0508f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1830173729}
   m_SourcePrefab: {fileID: 100100000, guid: b67f53cd10809434ab347a33bed0508f, type: 3}
 --- !u!4 &5032872037178509959
 Transform:
