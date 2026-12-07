@@ -16660,6 +16660,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d9827e7fe17f8da43990799c00e538dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectGrabbable
+  grabSpeed: 10
+  rotateSpeed: 12
+  grabDistance: 3
 --- !u!1 &583529545
 GameObject:
   m_ObjectHideFlags: 0
@@ -27801,6 +27804,7 @@ MonoBehaviour:
   pickUpLayerMask:
     serializedVersion: 2
     m_Bits: 128
+  pickUpDistance: 3
 --- !u!1 &1836333041
 GameObject:
   m_ObjectHideFlags: 0

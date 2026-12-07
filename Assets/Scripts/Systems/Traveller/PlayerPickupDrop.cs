@@ -1,21 +1,30 @@
 using UnityEngine;
 
+namespace PRTL
+{
     public class PlayerPickupDrop : MonoBehaviour
     {
         [SerializeField] private Transform playerCameraTransform;
         [SerializeField] private Transform objectGrabPointTransform;
         [SerializeField] private LayerMask pickUpLayerMask;
+        [SerializeField] private float pickUpDistance = 3f;
         
         private ObjectGrabbable objectGrabbable;
+        public ObjectGrabbable GrabbedObject => objectGrabbable; //Exposes ObjectGrabbable as a read only so Teleporter script can notify whne player crosses portal plane.
         
         private void Update()
         {
+            //Keep script synced (Is we auto drop bc of distance prevent having to press E twice on the next pickup)
+            if (objectGrabbable != null && !objectGrabbable.isGrabbing)
+            {
+                objectGrabbable = null;
+            }
+            
             if (Input.GetKeyDown(KeyCode.E))
             {
                 if (objectGrabbable == null)
                 {
                     //Not carrying an object, try to grab!
-                    float pickUpDistance = 3f; //Distance player can pick up object.
                     if (Physics.Raycast(playerCameraTransform.position, playerCameraTransform.forward,
                             out RaycastHit raycastHit, pickUpDistance, pickUpLayerMask))
                     {
@@ -32,7 +41,12 @@ using UnityEngine;
                     objectGrabbable = null;
                 }
             }
+            
+
         }
     }  
 
 
+
+}
+   

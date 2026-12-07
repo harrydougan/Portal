@@ -128,6 +128,13 @@ namespace PRTL
                     fpMovement.HorizontalVelocity = new Vector3(totalVelocity.x, 0f, totalVelocity.z);
                     fpMovement.VerticalVelocity = new Vector3(0f, totalVelocity.y, 0f);
                 }
+
+                PlayerPickupDrop pickupDrop = target.GetComponent<PlayerPickupDrop>();
+                
+                if (pickupDrop != null && pickupDrop.GrabbedObject != null) //Checks if player is currently carrying object as they teleport
+                {
+                    pickupDrop.GrabbedObject.OnPlayerTeleported(); //Tells our carried oject that player has also teleported and clears activePortal
+                }
             }
 
 
@@ -151,6 +158,12 @@ namespace PRTL
                     Vector3 localAngular = transform.InverseTransformDirection(rb.angularVelocity);
                     localAngular = Quaternion.Euler(0, 0, 180) * localAngular;
                     rb.angularVelocity = reciever.TransformDirection(localAngular);
+                }
+
+                ObjectGrabbable grabbable = target.GetComponent<ObjectGrabbable>(); //Check if Traveller object is grabbable item
+                if (grabbable != null)
+                {
+                    grabbable.NotifyTeleported(this);//Pass reference so ObjectGrabbable knows which portal to project grab point through until player follows
                 }
             }
 
