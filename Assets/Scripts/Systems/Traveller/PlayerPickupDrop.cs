@@ -41,8 +41,6 @@ namespace PRTL
                     objectGrabbable = null;
                 }
             }
-            
-
         }
     }  
 
