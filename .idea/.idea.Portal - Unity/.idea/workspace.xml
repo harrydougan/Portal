@@ -11,11 +11,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="68cf0a7c-0af7-4707-bcb6-d71dcc6d9455" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Portal - Unity/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Portal - Unity/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/PortalLevel.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/PortalLevel.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Systems/Traveller/PlayerPickupDrop.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Systems/Traveller/PlayerPickupDrop.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Anton SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Anton SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Bangers SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Roboto-Bold SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Examples &amp; Extras/Resources/Fonts &amp; Materials/Roboto-Bold SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/Montserrat-Bold SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/Montserrat-Bold SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/Montserrat-VariableFont_wght SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/Montserrat-VariableFont_wght SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,61 +36,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.141418739264023E-22" />
-      <entry key="MS500" value="6.197666714032624E-5" />
-      <entry key="S2" value="0.09650428752001627" />
-      <entry key="S5" value="0.5386940763547989" />
-      <entry key="S10" value="1.3230232012208796" />
-      <entry key="S30" value="4.999983964111609" />
-      <entry key="S60" value="8.146885636933682" />
-      <entry key="M2" value="10.634204924518706" />
-      <entry key="M5" value="14.036277160150819" />
-      <entry key="M10" value="30.69633237511487" />
-      <entry key="M15" value="56.291106386500914" />
-      <entry key="M30" value="132.33144246691143" />
-      <entry key="H1" value="253.4050105807406" />
-      <entry key="H2" value="428.4494728941233" />
-      <entry key="H4" value="663.5537811932015" />
-      <entry key="D1" value="1173.0938609089121" />
-      <entry key="W1" value="1326.502840326909" />
+      <entry key="MS100" value="1.0000000000000093" />
+      <entry key="MS500" value="1.001594769317526" />
+      <entry key="S2" value="1.2742304498803636" />
+      <entry key="S5" value="1.8796765199843795" />
+      <entry key="S10" value="2.3202560411965107" />
+      <entry key="S30" value="2.7544681618112685" />
+      <entry key="S60" value="3.309032377106396" />
+      <entry key="M2" value="5.413851928014882" />
+      <entry key="M5" value="10.816089838954198" />
+      <entry key="M10" value="25.933062796418415" />
+      <entry key="M15" value="49.35668072789907" />
+      <entry key="M30" value="123.09531738569407" />
+      <entry key="H1" value="244.40760321590585" />
+      <entry key="H2" value="421.18492433937126" />
+      <entry key="H4" value="658.5574047715075" />
+      <entry key="D1" value="1173.7258923253694" />
+      <entry key="W1" value="1329.1199915684597" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000015288767812" />
-      <entry key="S5" value="1.00719141525728" />
-      <entry key="S10" value="1.1387118759792427" />
-      <entry key="S30" value="2.3316363008971734" />
-      <entry key="S60" value="3.53102157358257" />
-      <entry key="M2" value="4.540571579491602" />
-      <entry key="M5" value="5.815717882236786" />
-      <entry key="M10" value="10.245255546839172" />
-      <entry key="M15" value="16.032113865717946" />
-      <entry key="M30" value="32.35503678048711" />
-      <entry key="H1" value="59.03653734778356" />
-      <entry key="H2" value="96.24836138679272" />
-      <entry key="H4" value="142.61731323356426" />
-      <entry key="D1" value="237.7370800644047" />
-      <entry key="W1" value="265.803043946192" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.331196187150577E-152" />
+      <entry key="S2" value="1.235649705523281E-38" />
+      <entry key="S5" value="6.916237492600375E-16" />
+      <entry key="S10" value="2.9839585856473385E-8" />
+      <entry key="S30" value="0.006925542337603658" />
+      <entry key="S60" value="0.19244067040934335" />
+      <entry key="M2" value="1.0600070935563923" />
+      <entry key="M5" value="3.249994522157665" />
+      <entry key="M10" value="7.658830259347176" />
+      <entry key="M15" value="13.205369408740674" />
+      <entry key="M30" value="29.364443914658462" />
+      <entry key="H1" value="56.24200808839498" />
+      <entry key="H2" value="93.94275995033458" />
+      <entry key="H4" value="140.89878103610135" />
+      <entry key="D1" value="237.25721153719732" />
+      <entry key="W1" value="265.72633195548406" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1576579472701432E-11" />
-      <entry key="MS500" value="0.006527649951779227" />
-      <entry key="S2" value="0.35845852512945325" />
-      <entry key="S5" value="1.0074045336225093" />
-      <entry key="S10" value="1.978460602581011" />
-      <entry key="S30" value="6.972784415193653" />
-      <entry key="S60" value="11.432758329786934" />
-      <entry key="M2" value="15.027571807855955" />
-      <entry key="M5" value="19.781385150491765" />
-      <entry key="M10" value="40.88748388004868" />
-      <entry key="M15" value="72.26999374395285" />
-      <entry key="M30" value="164.63331977708768" />
-      <entry key="H1" value="312.3900793846435" />
-      <entry key="H2" value="524.6529127726732" />
-      <entry key="H4" value="806.1361804970386" />
-      <entry key="D1" value="1410.8208471146813" />
-      <entry key="W1" value="1592.3042628107057" />
+      <entry key="MS100" value="1.0336246489651236E-4" />
+      <entry key="MS500" value="0.16107739235693624" />
+      <entry key="S2" value="0.8664473047117602" />
+      <entry key="S5" value="1.6215216395683163" />
+      <entry key="S10" value="2.1514210312059725" />
+      <entry key="S30" value="2.690213507888428" />
+      <entry key="S60" value="3.4508841916885893" />
+      <entry key="M2" value="6.420297385216569" />
+      <entry key="M5" value="14.018801836994703" />
+      <entry key="M10" value="33.54751117464993" />
+      <entry key="M15" value="62.515578583235026" />
+      <entry key="M30" value="152.41019771483383" />
+      <entry key="H1" value="300.59991952528367" />
+      <entry key="H2" value="515.0835089252502" />
+      <entry key="H4" value="799.4215275768722" />
+      <entry key="D1" value="1410.9730028701515" />
+      <entry key="W1" value="1594.8446985996375" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -128,9 +129,9 @@
 }</component>
   <component name="RunManager" selected="Unity Attach To.Attach to">
     <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/Builds/Portal.exe" />
+      <option name="EXE_PATH" value="$PROJECT_DIR$/Builds/WindowsBuild\Portal.exe" />
       <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="D:\UnityDevelopment\GitHub\Portal - Unity\Builds" />
+      <option name="WORKING_DIRECTORY" value="D:\UnityDevelopment\GitHub\Portal - Unity\Builds\WindowsBuild" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />

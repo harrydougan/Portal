@@ -16,7 +16,7 @@ namespace PRTL
                 cameraA.targetTexture.Release();
             }
             //Correct Camera Scaling through portal to screen size
-            cameraA.targetTexture = new RenderTexture(Screen.width, Screen.height, 24);
+            cameraA.targetTexture = new RenderTexture(Screen.width, Screen.height, 24, RenderTextureFormat.DefaultHDR);
             cameraAMat.mainTexture = cameraA.targetTexture;
 
             
@@ -25,7 +25,7 @@ namespace PRTL
                 cameraB.targetTexture.Release();
             }
             //Correct Camera Scaling through portal to screen size
-            cameraB.targetTexture = new RenderTexture(Screen.width, Screen.height, 24);
+            cameraB.targetTexture = new RenderTexture(Screen.width, Screen.height, 24, RenderTextureFormat.DefaultHDR);
             cameraBMat.mainTexture = cameraB.targetTexture;
         }
     }
