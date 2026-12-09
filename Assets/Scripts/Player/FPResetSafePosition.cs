@@ -19,6 +19,7 @@ namespace PRTL
         EState state = EState.Idle;
 
         [SerializeField] Volume transitionVolume;
+        [SerializeField] private string deathTag = "DeathFloor";
 
         void SetVolumeVisible(bool visible)
         {
@@ -55,7 +56,14 @@ namespace PRTL
             }
         }
 
-
+        public void TriggerReset()
+        {
+            if (state == EState.Idle)
+            {
+                ChangeState(EState.Transition);
+            }
+        }
+        
         #region Unity Methods
         private void Start()
         {
@@ -70,13 +78,8 @@ namespace PRTL
 
         private void Update()
         {
-           if (Root.position.y <= -14.5f && state == EState.Idle) // Change for level of death floor on Y
-            {
-                ChangeState(EState.Transition);
-            }
-
            if (state == EState.Transition)
-            {
+           {
 
                 float maxDelta = 15f * Time.deltaTime; // Speed of transition
 
@@ -95,10 +98,8 @@ namespace PRTL
 
                     ChangeState(EState.Idle);
                 }
-
-            }
-
-            SetVolumeVisible(state == EState.Transition);
+           }
+           SetVolumeVisible(state == EState.Transition);
         }
 
         private void LateUpdate()
@@ -107,6 +108,15 @@ namespace PRTL
             {
                 safePosition = Root.position;
                 nextCheckTime = Time.time + 0.5f;
+            }
+        }
+
+        private void OnTriggerEnter(Collider other)
+        {
+            if (other.CompareTag(deathTag))
+            {
+                Debug.Log("Reset Safe");
+                TriggerReset();
             }
         }
         #endregion
