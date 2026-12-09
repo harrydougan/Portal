@@ -134,7 +134,7 @@ namespace PRTL
 
             //First check are we upright, if not DO it.
             //Need to check because you can't move the camera while uprighting so for flat portals it is unresponsive
-            if (Vector3.Dot(target.up, new Vector3(0, 1, 0)) != 1)
+            if (Vector3.Dot(target.up, Vector3.up) < 0.999f)
             {
                 StartCoroutine(UprightRoutine(target.rotation, upright, target, uprightTime));
             }
@@ -145,7 +145,16 @@ namespace PRTL
                 // Create new vector with both horizontal and vertical then apply transformations to that, much cleaner
                 Vector3 totalVelocity = fpMovement.HorizontalVelocity + fpMovement.VerticalVelocity;
                 totalVelocity = relRotation * totalVelocity;
-
+                
+                // exiting a ceiling or floor portal (normal is mostly vertical),
+                // damp minor sideways walk drift so falling straight out drops vertically like cube
+                Vector3 exitNormal = reciever.up.normalized;
+                if (Mathf.Abs(exitNormal.y) > 0.8f)
+                {
+                    totalVelocity.x *= 0.05f;
+                    totalVelocity.z *= 0.05f;
+                }
+                
                 //Cast back to silly format
                 fpMovement.HorizontalVelocity = new Vector3(totalVelocity.x, 0f, totalVelocity.z);
                 fpMovement.VerticalVelocity = new Vector3(0f, totalVelocity.y, 0f);
