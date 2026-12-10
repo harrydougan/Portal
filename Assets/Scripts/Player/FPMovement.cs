@@ -37,8 +37,6 @@ namespace PRTL
             set => verticalVelocity = value;
         }
 
-
-
         bool HasMoveInput => Controller.MoveInput != Vector2.zero;
 
         #region Unity Methods
@@ -193,7 +191,7 @@ namespace PRTL
             //Calculate push direction purely along horizontal axes
             Vector3 pushDir = new Vector3(hit.moveDirection.x, 0, hit.moveDirection.z);
 
-            //Apply impulse at contact point or to center of mass
+            //Apply impulse at contact point or to centre of mass
             targetRb.AddForce(pushDir * pushPower, ForceMode.Impulse);
         }
     }

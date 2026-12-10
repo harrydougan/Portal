@@ -40,10 +40,10 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _WaveHeight: -1
+    - _WaveHeight: 0
     - _WaveSpeed: 0.1
     m_Colors:
-    - _BaseColour: {r: 0.007843138, g: 0.18823525, b: 0, a: 1}
+    - _BaseColour: {r: 0.007843138, g: 0.18823522, b: 0, a: 0.007843138}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &8862137749113335497

@@ -67,8 +67,10 @@ namespace PRTL
                 return false;
 
             //Skip the entire recursion loop if the entrance portal isn't inside the player's view frustum
-            if (portalScreenRenderer != null && !VisibleFromCamera(portalScreenRenderer, mainCamera))
+            
+            if (portalScreenRenderer != null  && !VisibleFromCamera(portalScreenRenderer, mainCamera))
                 return false;
+            
             //If all checks pass, safe to proceed with portal rendering
             return true;
         }
