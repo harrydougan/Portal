@@ -66,10 +66,14 @@ namespace PRTL
             if (portalCamera.targetTexture == null)
                 return false;
 
-            //Skip the entire recursion loop if the entrance portal isn't inside the player's view frustum
+            //Note: Ive decided to leave this disabled as Ive noticed in the build version of game. It causes microstuttering when turning quickly towards a portal.
+            //Keeping it off as a performance measure for now
             
+            //Skip the entire recursion loop if the entrance portal isn't inside the player's view frustum
+            /*
             if (portalScreenRenderer != null  && !VisibleFromCamera(portalScreenRenderer, mainCamera))
                 return false;
+            */
             
             //If all checks pass, safe to proceed with portal rendering
             return true;
@@ -143,14 +147,17 @@ namespace PRTL
                 portalScreenRenderer.enabled = true;
             }
         }
-
+        
+        //Note: As stated above Ive disabled this due to performance issues.
+        /*
         //Tests whether a Renderers bounding box is visible inside a Main cameras view frustum
         private bool VisibleFromCamera(Renderer renderer, Camera cam)
         {
             GeometryUtility.CalculateFrustumPlanes(cam, frustumPlanes);
             return GeometryUtility.TestPlanesAABB(frustumPlanes, renderer.bounds);
         }
-
+        */
+        
         //Modifies portal cams projection matrix so its near clip plane slices cleanly along exit portals surface
         void SetNearClipPlane()
         {
