@@ -26,7 +26,7 @@ namespace PRTL
         public AudioSource orangeSound;
         public AudioSource invalidSound;
 
-        //Pre allocated buffer for Physics.OverlapBoxNonAlloc to avoid a heap allocation every time player shoots portal
+        //Reusable array to store overlapping colliders without creating junk every shot
         private readonly Collider[] overlapBuffer = new Collider[16]; 
         public float halfWidth => portalWidth * 0.5f;
         public float halfHeight => portalHeight * 0.5f;
