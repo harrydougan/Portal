@@ -2,6 +2,13 @@
 <p>
   In this repository I have included my Unity project file for my <i>Portal in Unity Project.</i>
 </p>
+<p>
+  👾 You can download and play the game here: <a href="https://harrydougan.itch.io/totally-not-portal">Totally Not Portal - Itch.io</a>
+</p>
+<p>
+  ▶️ Check out a walkthrough here: <a href="https://www.youtube.com/watch?v=I_3i-TjLY08">Totally Not Portal - Walkthrough</a>
+</p>
+
 <h3>Resource List:</h3>
 <p>Please see below a list of references for tutorials/articles I used to help me during this project.</p>
 <ul>
@@ -61,5 +68,14 @@
         </dl>
       </li>
     </ul>
+      <li>Shaders</li>
+      <ul>
+      <li>
+        <dl>
+          <a href="https://www.youtube.com/watch?v=2IhzPTS4av4">SIMPLE CARTOON WATER in Unity - Brackeys</a>
+        </dl>
+      </li>
     </ul>
+    </ul>
+     
 </ul>
