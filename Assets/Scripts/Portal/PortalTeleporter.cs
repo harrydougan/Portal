@@ -33,7 +33,7 @@ namespace PRTL
         public void SetSurfaceCollider(Collider newSurface)
         {
             ToggleSurfaceCollisions(surfaceCollider, false); //Re-enable physics collisions with old surface for any object mid portal
-            surfaceCollider = newSurface;
+            surfaceCollider = newSurface; //Stores collider
             ToggleSurfaceCollisions(surfaceCollider, true); //Disable physics collisions with new surface so overlapping objects dont hit wall behind portal
         }
 
@@ -85,9 +85,9 @@ namespace PRTL
             Quaternion relRotation = RelativeRotation; //Pull in our RelRotation calculation
 
             //Translate the object to the new portal using a local direction vector measured from the centre of poral to object
-            Vector3 portalToObj = target.position - transform.position;
-            portalToObj = relRotation * portalToObj;
-            target.position = reciever.position + portalToObj;
+            Vector3 rotatedOffset = relRotation * portalToTarget;
+            //Places the object at the exit portals position + rotated local offset
+            target.position = reciever.position + rotatedOffset;
 
             //Players and objects get treated differently; Player will always be sent upright and their movement is not RB, 
             //Objects will keep their orientation and use rb.linear and angular velocity
@@ -198,8 +198,10 @@ namespace PRTL
         //Trigger callbacks now a single handler to avoid duplicate collison logic
         void OnTriggerEnter(Collider other) => HandleTriggerState(other, true);
 
+        //trigger callback fired when a collider exits the portals trigger
         private void OnTriggerExit(Collider other) => HandleTriggerState(other, false);
 
+        //Handles the register/unregister of  portal travellers and toggles wall collisions
         private void HandleTriggerState(Collider other, bool isEntering)
         {
             bool isPlayer = other.CompareTag("Player");
@@ -209,11 +211,11 @@ namespace PRTL
 
             if (isEntering)
             {
-                overlappingColliders.Add(other);
+                overlappingColliders.Add(other); //Adds collider to the hashset so Update() can track it crossing dot product
             }
             else
             {
-                overlappingColliders.Remove(other);
+                overlappingColliders.Remove(other); //Removes collider from the hashset
             }
 
             if (surfaceCollider != null) //Toggle wall collision so object can pass through solid surface behind the portal
@@ -248,7 +250,7 @@ namespace PRTL
                     yield return null;
                 }
             }
-            playerTransform.rotation = final;
+            playerTransform.rotation = final; //Ensures player ends at the exact upright target rot when timer completes
         }
 
     }

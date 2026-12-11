@@ -12,7 +12,27 @@
   <component name="ChangeListManager">
     <list default="true" id="68cf0a7c-0af7-4707-bcb6-d71dcc6d9455" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Portal - Unity/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Portal - Unity/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Portal/PortalCamera.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Portal/PortalCamera.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameInput.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameInput.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameInput.inputactions" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/GameInput.inputactions.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Portal/PortalTeleporter.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Portal/PortalTeleporter.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Sounds/dragon-studio-glass-breaking-386153.mp3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Sounds/dragon-studio-glass-breaking-386153.mp3.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Icons.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Icons/URP.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Icons/URP.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Layout.wlt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Layout.wlt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Scripts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Scripts/Editor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Scripts/Readme.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TutorialInfo/Scripts/Readme.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data/Plugins/lib_burst_generated.wasm" beforeDir="false" afterPath="$PROJECT_DIR$/Data/Plugins/lib_burst_generated.wasm" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,61 +56,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000001927756" />
-      <entry key="S60" value="1.000026992436921" />
-      <entry key="M2" value="1.0103175012679342" />
-      <entry key="M5" value="1.3803686344650428" />
-      <entry key="M10" value="2.529712119868292" />
-      <entry key="M15" value="4.092701689832246" />
-      <entry key="M30" value="10.912910206180886" />
-      <entry key="H1" value="27.006987001783443" />
-      <entry key="H2" value="64.49363572643462" />
-      <entry key="H4" value="169.4943801260757" />
-      <entry key="D1" value="1180.218324394056" />
-      <entry key="W1" value="1932.6971978353097" />
+      <entry key="MS100" value="4.026179283099014E-36" />
+      <entry key="MS500" value="8.33640147951053E-8" />
+      <entry key="S2" value="0.017273897693381016" />
+      <entry key="S5" value="0.3801020746137009" />
+      <entry key="S10" value="2.090189927609284" />
+      <entry key="S30" value="7.931152205708197" />
+      <entry key="S60" value="11.24026570420821" />
+      <entry key="M2" value="13.403865952291673" />
+      <entry key="M5" value="14.90438292212914" />
+      <entry key="M10" value="15.44248138351277" />
+      <entry key="M15" value="15.635593146274614" />
+      <entry key="M30" value="16.343817270802592" />
+      <entry key="H1" value="21.868698583451327" />
+      <entry key="H2" value="46.25774179897335" />
+      <entry key="H4" value="132.16242290571168" />
+      <entry key="D1" value="1124.223282756938" />
+      <entry key="W1" value="1931.3974201253648" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.0434509253359766E-117" />
-      <entry key="MS500" value="5.26441884752541E-24" />
-      <entry key="S2" value="1.5147383076083387E-6" />
-      <entry key="S5" value="0.004700402445310557" />
-      <entry key="S10" value="0.06855948107527184" />
-      <entry key="S30" value="0.4092818702408014" />
-      <entry key="S60" value="0.6397603955195348" />
-      <entry key="M2" value="0.8028459463227046" />
-      <entry key="M5" value="1.0209751242314167" />
-      <entry key="M10" value="1.4370824649388592" />
-      <entry key="M15" value="1.9672347722327594" />
-      <entry key="M30" value="3.656218820361341" />
-      <entry key="H1" value="6.246722770618612" />
-      <entry key="H2" value="11.364087597345355" />
-      <entry key="H4" value="28.673992128808333" />
-      <entry key="D1" value="217.76092547027073" />
-      <entry key="W1" value="360.0518745772005" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000100670464385" />
+      <entry key="S2" value="1.0563281539131768" />
+      <entry key="S5" value="1.31643914849257" />
+      <entry key="S10" value="1.5625292423444046" />
+      <entry key="S30" value="1.825496116582273" />
+      <entry key="S60" value="1.908568168373883" />
+      <entry key="M2" value="1.9531884222827527" />
+      <entry key="M5" value="1.9810056519439203" />
+      <entry key="M10" value="1.9906238020235172" />
+      <entry key="M15" value="1.9983036221176973" />
+      <entry key="M30" value="2.1750559846792212" />
+      <entry key="H1" value="3.377666966141353" />
+      <entry key="H2" value="7.339088955654388" />
+      <entry key="H4" value="21.655229113463996" />
+      <entry key="D1" value="206.4778521414677" />
+      <entry key="W1" value="358.82910751354837" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.1018676664387585E-12" />
-      <entry key="MS500" value="0.00499257563751192" />
-      <entry key="S2" value="0.2658167943202308" />
-      <entry key="S5" value="0.5921966064324877" />
-      <entry key="S10" value="0.8270471071943094" />
-      <entry key="S30" value="1.3065832251049325" />
-      <entry key="S60" value="1.5822309873890938" />
-      <entry key="M2" value="1.7821982210090186" />
-      <entry key="M5" value="2.3869260260429415" />
-      <entry key="M10" value="3.9572422793188324" />
-      <entry key="M15" value="6.051645761268268" />
-      <entry key="M30" value="14.561698322911885" />
-      <entry key="H1" value="33.24705969283744" />
-      <entry key="H2" value="75.85141293723233" />
-      <entry key="H4" value="198.1608503852939" />
-      <entry key="D1" value="1397.970121242578" />
-      <entry key="W1" value="2292.746906298249" />
+      <entry key="MS100" value="3.047682004154327E-4" />
+      <entry key="MS500" value="0.1980593398312135" />
+      <entry key="S2" value="0.6974270122968165" />
+      <entry key="S5" value="1.351244295479602" />
+      <entry key="S10" value="3.323160902654401" />
+      <entry key="S30" value="9.553529226305276" />
+      <entry key="S60" value="13.026460569051654" />
+      <entry key="M2" value="15.28948947506143" />
+      <entry key="M5" value="16.85664809188163" />
+      <entry key="M10" value="17.418431111654133" />
+      <entry key="M15" value="17.624026491168426" />
+      <entry key="M30" value="18.51355107526614" />
+      <entry key="H1" value="25.242408542879453" />
+      <entry key="H2" value="53.592619027992725" />
+      <entry key="H4" value="153.81187206756292" />
+      <entry key="D1" value="1330.6924590603367" />
+      <entry key="W1" value="2290.2243660476893" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -105,33 +125,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Device#class com.jetbrains.rider.plugins.unity.run.devices.UnityEditorDeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider#Unity Attach To: Attach to&quot;: &quot;Unity Editor&quot;,
-    &quot;DeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider&quot;: &quot;Unity Editor&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Unity Attach To.Attach to.executor&quot;: &quot;Debug&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.smartKeys_rider&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Device#class com.jetbrains.rider.plugins.unity.run.devices.UnityEditorDeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider#Unity Attach To: Attach to": "Unity Editor",
+    "DeviceKind#com.jetbrains.rider.plugins.unity.run.devices.UnityDevicesProvider": "Unity Editor",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Unity Attach To.Attach to.executor": "Debug",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.smartKeys_rider",
+    "unity.profiler.toolWindow.autoShown": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Unity Attach To.Attach to">
     <configuration name="Standalone Player" type="RunUnityExe" factoryName="Unity Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/Builds/WindowsBuild/Portal.exe" />
+      <option name="EXE_PATH" value="$PROJECT_DIR$/Builds/Portal Game\Portal.exe" />
       <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="D:\UnityDevelopment\GitHub\Portal - Unity\Builds\WindowsBuild" />
+      <option name="WORKING_DIRECTORY" value="D:\UnityDevelopment\GitHub\Portal - Unity\Builds\Portal Game" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="ENV_FILE_PATHS" value="" />
       <option name="REDIRECT_INPUT_PATH" value="" />
